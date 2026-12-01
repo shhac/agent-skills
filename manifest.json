@@ -1,10 +1,10 @@
 {
   "agent-notion": {
     "repo": "shhac/agent-notion",
-    "tag": "skill-v0.10.4",
-    "commit": "fb58899e8a29d0eec972e8492abff9715f5d1c9b",
-    "version": "0.10.4",
-    "synced_at": "2026-08-31T22:26:41Z"
+    "tag": "v0.10.3",
+    "commit": "d21e4ca6a3d44f44b022a05b37af14a643405878",
+    "version": "0.10.3",
+    "synced_at": "2026-12-01T11:06:45Z"
   },
   "agent-cloudflare": {
     "repo": "shhac/agent-cloudflare",
