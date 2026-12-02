@@ -57,10 +57,10 @@
   },
   "agent-slack": {
     "repo": "shhac/agent-slack",
-    "tag": "v0.52.1",
-    "commit": "1545e9e08e57de4419f7ef14e472f9e2b97d9abc",
-    "version": "0.52.1",
-    "synced_at": "2026-11-04T11:31:28Z"
+    "tag": "v0.52.2",
+    "commit": "a87cb6bc507beec9ae9612fd604cd8338a7557d1",
+    "version": "0.52.2",
+    "synced_at": "2026-12-02T13:12:06Z"
   },
   "agent-sql": {
     "repo": "shhac/agent-sql",
