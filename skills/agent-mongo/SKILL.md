@@ -5,7 +5,8 @@ description: |
   or indexes, querying documents (find, get by id, count, sample, distinct,
   aggregate), checking database or collection statistics, or managing
   MongoDB connections and credentials — including identity-provider login
-  (MONGODB-OIDC, workforce/workload identity federation, SSO).
+  (MONGODB-OIDC, workforce/workload identity federation, SSO) and AWS IAM
+  authentication (MONGODB-AWS, aws-vault).
 allowed-tools: Bash(agent-mongo *) Read Grep Glob
 ---
 
@@ -41,8 +42,9 @@ exists holding different values, the add is refused; follow the error's hint
 with `--credential`). `connection list` always redacts passwords in
 connection strings.
 
-Some deployments authenticate against an identity provider instead
-(MONGODB-OIDC) — see [references/auth.md](references/auth.md) to set one up.
+Some deployments authenticate against an identity provider (MONGODB-OIDC) or
+AWS IAM (MONGODB-AWS) instead — see [references/auth.md](references/auth.md)
+to set one up.
 
 **If any command fails with `fixable_by: human` naming `credential login`,
 stop and ask the person to run it.** No retry fixes it and no agent can
@@ -131,7 +133,7 @@ agent-mongo credential list                              # passwords always reda
 agent-mongo credential remove acme --force               # even if connections reference it
 ```
 
-Credentials are stored separately from connections, in the OS secret store when available (macOS Keychain, Linux Secret Service, Windows Credential Manager) with plaintext-config fallback. `credential list` shows the `storage` source per credential. Plaintext entries are auto-upgraded to the keychain on first use (reported via a stderr `{"notice": ...}` line — not an error). When you rotate a password, just re-add the credential — all connections referencing it pick up the new auth automatically.
+Credentials are stored separately from connections, in the OS secret store when available (macOS Keychain, Linux Secret Service, Windows Credential Manager) with plaintext-config fallback (except an AWS session, which is keychain-only). `credential list` shows the `storage` source per credential. Plaintext entries are auto-upgraded to the keychain on first use (reported via a stderr `{"notice": ...}` line — not an error). When you rotate a password, just re-add the credential — all connections referencing it pick up the new auth automatically.
 
 ### Secure credential entry — never paste a secret into `--password`
 
