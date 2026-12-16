@@ -64,10 +64,10 @@
   },
   "agent-sql": {
     "repo": "shhac/agent-sql",
-    "tag": "skill-v1.19.3",
-    "commit": "a360399de538778976a06890a4c8367bac5f64e6",
-    "version": "1.19.3",
-    "synced_at": "2026-08-31T18:14:17Z"
+    "tag": "v1.20.0",
+    "commit": "f844e1d0d2765925f17b28353bbda48552813ac1",
+    "version": "1.20.0",
+    "synced_at": "2026-12-16T02:41:06Z"
   },
   "agent-statsig": {
     "repo": "shhac/agent-statsig",
