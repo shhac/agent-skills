@@ -64,10 +64,10 @@
   },
   "agent-sql": {
     "repo": "shhac/agent-sql",
-    "tag": "v1.21.0",
-    "commit": "13e5289df1f7aa2086d9e57923111b779b8c1c6d",
-    "version": "1.21.0",
-    "synced_at": "2026-12-16T14:15:38Z"
+    "tag": "v1.21.1",
+    "commit": "5e1a4f0c31529f901317856dbd3db663a3ab4df9",
+    "version": "1.21.1",
+    "synced_at": "2026-12-16T14:49:11Z"
   },
   "agent-statsig": {
     "repo": "shhac/agent-statsig",
