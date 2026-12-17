@@ -36,10 +36,10 @@
   },
   "agent-mongo": {
     "repo": "shhac/agent-mongo",
-    "tag": "v0.15.3",
-    "commit": "4b1858acd176190a1a525364b4f6b4bff18750f2",
-    "version": "0.15.3",
-    "synced_at": "2026-12-16T14:49:21Z"
+    "tag": "v0.15.4",
+    "commit": "dfc64eb64465ca59d1e6c33b194b5626ed313c8e",
+    "version": "0.15.4",
+    "synced_at": "2026-12-17T10:41:18Z"
   },
   "agent-posthog": {
     "repo": "shhac/agent-posthog",
