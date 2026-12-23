@@ -152,5 +152,12 @@
     "commit": "97707b508cca093c6f82c82cd4be44fe8932f831",
     "version": "0.1.0",
     "synced_at": "2026-10-28T14:39:56Z"
+  },
+  "agent-aws-config": {
+    "repo": "shhac/agent-aws-config",
+    "tag": "v0.1.0",
+    "commit": "5c0d15b838f57ace7edbc04d94b0b5cf2e3cba51",
+    "version": "0.1.0",
+    "synced_at": "2026-12-23T15:20:09Z"
   }
 }
